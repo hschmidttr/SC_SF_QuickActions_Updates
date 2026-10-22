@@ -1,6 +1,6 @@
 {
-  "version": "4.9.0",
+  "version": "4.10.0",
   "min_version": "4.9.0",
-  "notes": "Security update: now uses a Salesforce Connected App. Sign-in required after updating, then you stay signed in for 30 days.",
+  "notes": "Sign-in fix: no more Bad_OAuth_Token errors, plus SLA tracking for SCs and a diagnostics log in Settings.",
   "url": "https://trten.sharepoint.com/:f:/s/SCDevelopment/IgBSjEzylRcCT71wfmM-6wlBAe-Q9rGQrbdQ2rZDAxnCdHs?e=VhRZDY"
 }
